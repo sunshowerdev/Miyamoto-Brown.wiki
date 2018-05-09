@@ -6,7 +6,9 @@ Enemies do not have health bars in Miyamoto Brown. Most are very easy to dispatc
 1. When enemies are inflicted with **nonlethal** damage, they will flash white.
 2. When enemies are inflicted with **lethal** damage they will flash red.
 --2a. At this point, if the enemy is on the ground after _exiting_ a damaged state and NOT in the middle of an airborne state (i.e. being juggled by the player), they will have their death animation play (usually being knocked back). At this point, the enemy will die after this "dead_grounded" animation is finished. They are no longer in a state where the player can interact with them.
---2b. However, if the enemy is put into a state where they are not on the ground, such as being thrown, being knocked into the air, or otherwise not being in their idle, grounded state upon taking lethal damage, the player can continue hitting them as long as they are able. Since enemies can be used as projectiles in some attacks, this is preferable. Any additional damage after inflicting lethal damage will have the same effect of the enemy flashing red, and a more harsh sound effect playing to indicate this. 
+--2b. However, if the enemy is put into a state where they are not on the ground, such as being thrown, being knocked into the air, or otherwise not being in their idle state after taking lethal damage, the player can continue hitting them as long as they are able. Since enemies can be used as projectiles in some attacks, this is preferable. 
+
+Any additional damage after inflicting lethal damage will have the same effect of the enemy flashing red, and a more harsh sound effect playing to indicate this. 
 
 When the enemy in this lethal state is knocked to the ground, it will not get up. It will immediately enter its "dead_grounded" animation, after which it will die. 
 
