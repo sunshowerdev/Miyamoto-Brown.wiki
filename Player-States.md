@@ -2,7 +2,9 @@
 ### Idle
 Default state.
 ### Walking
+Moving left and right from a standing position. 
 ### Dashing 
+Quickly moving left and right from a standing position. Includes some delay/loss of control upon stopping.
 ### Blocking
 ### Damaged (dmg_light, dmg_proj) 
 
