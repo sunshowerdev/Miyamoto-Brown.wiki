@@ -1,7 +1,17 @@
 # Damage Overview
 Damage in Miyamoto Brown is calculated in the same way for both the player and enemies. Each source of damage is given a category to determine its effects on the recipient of the damage. **Damage Types have nothing to do with the amount of damage received,** even if the two usually correlate similarly. They are totally separate values.
 
+## Damage Tenets (Unbreakable Rules of Damage)
+1. Player and Enemies CANNOT ACT while taking damage (henceforth known as _hitstun_). Other objects may act upon them, such as when a player or enemy reacts to damage by being thrown back into a wall, and entering a state of 'wallbounce'. 
+2. By default, touching an enemy should not deal damage. Think of Miyamoto Brown's environment as a fighting game microcosm. The only exception to this would be when it is obvious (i.e. an enemy covered in spikes, an enemy literally on fire)
+3. ALL damage types must be categorized into one of the below categories.
+
 ## Damage Types
+
+### Environmental (dmg_env)
+Examples: A falling chandelier. Standing in fire. Jets of steam.
+
+Environmental damage is an oddball category for various damage in the environment that cannot be blocked against, but may behave similarly to other types of damage.
 
 ### Light (dmg_light)
 Examples: A basic punch. A swing with a small pocket knife. A jab. A peck from a bird. 
